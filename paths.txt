@@ -1,0 +1,15 @@
+from,to,price,time
+Eko Atlantic,Obalende,300,20
+Eko Atlantic,Lekki Toll,500,25
+Obalende,CMS,200,10
+Obalende,Lekki Toll,200,10
+Obalende,Oshodi,500,40
+Lekki Toll,Oshodi,700,60
+CMS,Agege,500,40
+CMS,Ketu,500,20
+Ketu,Ikeja,300,5
+Agege,Ikeja,100,5
+Ikeja,Agege,100,5
+Ikeja,Secretariat,300,5
+Oshodi,Meiran,300,15
+Agege,Meiran,300,15
