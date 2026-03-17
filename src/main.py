@@ -8,7 +8,7 @@ import networkx as nx
 
 
 
-df = pd.read_excel("dataset.xlsx")
+df = pd.read_excel("./dataset/dataset.xlsx")
 
 df["start"] = df["start"].str.strip().str.lower()
 df["end"]   = df["end"].str.strip().str.lower()
